@@ -1,4 +1,4 @@
-#PhotoxOrganizer 开发路线图
+#开发路线图
 
 #### version 0.0 
 - [x] Python程序通用空框架
