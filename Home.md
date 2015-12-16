@@ -20,7 +20,11 @@
                            ...
 ```
 
-##开发路线图
+## 开发人员
+@penguinjing - 主程  
+@lixiguangzhou - 程序员
+
+## 开发路线图
 
 #### version 0.0 
 - [x] 建立Python程序通用空框架
